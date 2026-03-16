@@ -1,0 +1,315 @@
+.container {
+  width: 900px;
+  margin: 24px auto;
+  font-family: "Roboto", "Helvetica", Arial, sans-serif;
+  color: #111;
+  background: #f6f7f9;
+  padding: 18px 0 48px;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.download-pdf-btn {
+  background: #0b6b8c;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.download-pdf-btn:hover {
+  opacity: 0.92;
+}
+
+.card {
+  border: none;
+  padding: 8px 0;
+  margin-bottom: 6px;
+  background: transparent;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  padding: 10px 12px;
+  border: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+/* proposal-specific tweaks to better match the provided image */
+.proposal-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #08384a;
+}
+
+/* header band styles */
+.proposal-band {
+  background: #0b6b8c;
+  color: #fff;
+  padding: 10px 12px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* a bordered section that looks like the PDF content area */
+.proposal-box {
+  background: #fff;
+  border: 1px solid #d7dbe0;
+  padding: 12px;
+}
+
+/* overall proposal area (white page) */
+#proposal-root {
+  background: #ffffff;
+  padding: 14px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.02);
+}
+
+/* centered title band */
+.proposal-band {
+  background: #0b6b8c;
+  color: #fff;
+  padding: 12px 12px;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  font-family: "Montserrat", "Roboto", sans-serif;
+  letter-spacing: 0.6px;
+}
+
+/* proposal header area */
+.proposal-header-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 4px;
+}
+
+.proposal-left,
+.proposal-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.proposal-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #08384a;
+  font-family: "Montserrat", "Roboto", sans-serif;
+}
+
+/* tables used throughout the proposal */
+.proposal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+}
+.proposal-table th,
+.proposal-table td {
+  border: 1px solid #e6ecef;
+  padding: 8px 10px;
+}
+.proposal-table th {
+  background: #0b6b8c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+.proposal-table td {
+  font-size: 13px;
+}
+
+.proposal-table td:first-child {
+  font-weight: 700;
+  width: 48%;
+}
+.proposal-table td:nth-child(2) {
+  width: 18%;
+  text-align: left;
+}
+.proposal-table td:nth-child(3),
+.proposal-table td:nth-child(4) {
+  width: 17%;
+  text-align: right;
+}
+
+.totals-row td {
+  background: #eaf4f8;
+  font-weight: 700;
+}
+
+/* building table specific tweaks */
+.buildings-box {
+  margin-top: 10px;
+}
+.buildings-box table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.buildings-box th,
+.buildings-box td {
+  border: 1px solid #e6ecef;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+.buildings-box th {
+  background: #f0f4f6;
+  font-weight: 700;
+}
+
+/* binding checklist formatting */
+.binding-list {
+  margin-top: 8px;
+}
+.binding-list ul {
+  margin: 6px 0 0 18px;
+}
+.binding-list li {
+  margin: 6px 0;
+}
+
+/* small fine print */
+.important-note {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* auth pages */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+.auth-card {
+  width: 360px;
+  background: #fff;
+  border: 1px solid #d7dbe0;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+.auth-card h2 {
+  margin-bottom: 12px;
+  color: #08384a;
+}
+.auth-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #e6ecef;
+}
+.auth-form .primary {
+  width: 100%;
+  padding: 10px;
+  background: #0b6b8c;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+.site-header-inner {
+  width: 900px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+.site-header .brand a {
+  color: #0b6b8c;
+  font-weight: 700;
+  text-decoration: none;
+}
+.brand-logo {
+  height: 36px;
+  display: inline-block;
+}
+.site-nav a {
+  margin-left: 12px;
+  color: #08384a;
+  text-decoration: none;
+}
+.link-button {
+  background: transparent;
+  border: none;
+  color: #08384a;
+  cursor: pointer;
+  margin-left: 8px;
+}
+.btn-register {
+  background: #0b6b8c;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+/* generic form controls */
+.form-field {
+  margin-bottom: 12px;
+}
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #08384a;
+}
+.form-input {
+  width: 97%;
+  padding: 10px;
+  border: 1px solid #e6ecef;
+  border-radius: 4px;
+}
+.btn {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+.btn.primary {
+  background: #0b6b8c;
+  color: #fff;
+}
+.btn.secondary {
+  background: #f0f4f6;
+  color: #08384a;
+}
+
+/* table header (blue band) */
+.proposal-table thead th {
+  background: #0b6b8c;
+  color: #fff;
+  font-weight: 700;
+  text-align: left;
+  padding: 10px 12px;
+}
+
+/* totals row emphasis */
+.totals-row td {
+  background: #eaf4f8;
+  font-weight: 700;
+}
+
+/* subtle small text for footers/checklist */
+.small-note {
+  font-size: 12px;
+  color: #444;
+  line-height: 1.35;
+}
